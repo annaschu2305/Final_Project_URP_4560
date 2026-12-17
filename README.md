@@ -6,12 +6,14 @@ This project uses Python and ArcPy in an ArcGIS Pro script tool to examine acces
 
 The study area is limited to participating DART communities and excludes mapped bodies of water. This is a proximity-based analysis, not a street-network walking-time analysis: a half-mile buffer is used as an approximation of a ten-minute walk.
 
+Although this tool was originally crafted to assess DART's new fixed routes and their coverage, this tool can be used for any transit service in the US that has its stops as coordinates available as a .txt file!
+
 ## Requirements
 
 - ArcGIS Pro with Python and ArcPy, plus the `requests` and `pandas` packages available in the ArcGIS Pro Python environment.
 - Internet access to download data from the U.S. Census Bureau's ACS API and TIGER/Line files.
 - A U.S. Census API key.
-- Input files for DART bus stops, participating-community boundaries, and water polygons.
+- Input files for bus stops, participating-community boundaries, and water polygons.
 - The supplied `.py` script and ArcGIS Pro toolbox (`.atbx`).
 - Optional: `service_area_Transit_Need_Coverage.lyrx`, the saved bivariate symbology layer file. The layer file must be stored where the script expects it, and its fields must match the output fields.
 
